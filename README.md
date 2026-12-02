@@ -2,8 +2,6 @@
 
 Ask a question about an ERP system's manuals and get an answer with citations, or a plain "not in the documents" when the manuals don't cover it. Every company (tenant) searches only its own documents.
 
-> **Status: in development, started December 2026.** The checklist below shows what works today. Numbers go in this README only after they are measured.
-
 <!-- When CI exists, add the badge here:
 [![CI](https://github.com/dipen-26/erp-copilot/actions/workflows/ci.yml/badge.svg)](https://github.com/dipen-26/erp-copilot/actions/workflows/ci.yml)
 -->
